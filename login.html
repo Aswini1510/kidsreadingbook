@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Kid's Reading Book </title>
+        <link rel="stylesheet" type="text/css" href="read.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Playwrite+AU+QLD:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <style>
+            body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    background-color: #ADD8E6; /* Light Blue background from previous sections */
+    display: flex; /* Helps to vertically center the form */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Full viewport height */
+}
+            .login-page-container {
+    width: 100%;
+    max-width: 500px; /* Constrain the width of the form elements */
+    padding: 20px;
+    text-align: center;
+}
+
+.login-form-box {
+    /* No visible box boundary in the screenshot, just centered content */
+    padding: 20px;
+}
+
+/* --- Social Login Buttons --- */
+.social-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 600;
+    text-transform: uppercase;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.icon-placeholder {
+    font-size: 1.5em;
+    margin-right: 15px;
+}
+
+.google-button {
+    background-color: #fff; /* White background */
+    color: #333; /* Dark text */
+    border: 1px solid #ccc;
+}
+/* You would need to use a proper Google icon (SVG or Font Awesome) for the 'G' */
+
+.apple-button {
+    background-color: #000; /* Black background */
+    color: #fff; /* White text */
+}
+/* You would need to use a proper Apple icon (SVG or Font Awesome) for the '' */
+
+
+/* --- Divider "or" --- */
+.divider {
+    position: relative;
+    height: 1px;
+    background-color: #aaa;
+    margin: 30px 0;
+}
+
+.or-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ADD8E6; /* Match background color */
+    padding: 0 15px;
+    color: #888;
+    font-size: 0.9em;
+    text-transform: uppercase;
+}
+
+/* --- Form Inputs --- */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+    box-sizing: border-box; /* Include padding/border in element's total width */
+}
+/* Placeholder text style is usually set by the browser, but can be customized */
+
+
+/* --- Start Reading Button --- */
+.start-reading-button {
+    background-color: #ff8c00; /* Bright Orange color */
+    color: #000; /* Black text on button */
+    padding: 15px 40px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+.start-reading-button:hover {
+    background-color: #ff9933; 
+}
+
+/* --- Footer Links & Text --- */
+.terms-text {
+    color: #000;
+    font-size: 0.9em;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+.footer-link, .footer-link-help {
+    color: #002244; /* Dark blue color */
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.footer-link-help {
+    text-decoration: none; /* Help link is not underlined in the original image */
+}
+
+.sign-up {
+    text-decoration: underline !important; /* SIGN UP text is underlined */
+}
+
+.help-text {
+    font-size: 0.9em;
+    color: #000;
+    margin-bottom: 10px;
+}
+        </style>
+    </head>
+ <body>
+   
+    <main class="login-page-container">
+        <div class="login-form-box">
+            <h1>Start Your Free Trial Now!</h1>
+    <p>Sign up now to claim your FREE 7-day trial of KidsReading Gold!</p>
+            <a href="#" class="social-button google-button">
+                <span class="icon-placeholder">G</span>
+                CONTINUE WITH GOOGLE
+            </a>
+            
+            <a href="#" class="social-button apple-button">
+                <span class="icon-placeholder"></span>
+                CONTINUE WITH APPLE
+            </a>
+
+            <div class="divider">
+                <span class="or-text">or</span>
+            </div>
+
+            <form class="login-form">
+                <input type="email" placeholder="Email" class="form-input">
+                <input type="password" placeholder="Password" class="form-input">
+
+                <button type="submit" class="start-reading-button">
+                    START READING
+                </button>
+            </form>
+
+            <p class="terms-text">
+                By continuing, you agree to our
+                <a href="#" class="footer-link">Terms of service</a> and 
+                <a href="#" class="footer-link">Privacy policy</a>
+            </p>
+
+            <p class="help-text">
+                Need help Logging in? <a href="#" class="footer-link-help">Click here</a>
+            </p>
+            
+            <p class="help-text">
+                New to KidsReading? <a href="#" class="footer-link-help sign-up">SIGN UP</a>
+            </p>
+
+        </div>
+    </main>
+ </body>
+</html>

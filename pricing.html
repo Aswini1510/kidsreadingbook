@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Kid's Reading Book </title>
+        <link rel="stylesheet" type="text/css" href="read.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Playwrite+AU+QLD:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        
+         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Playwrite+AU+QLD:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Playwrite+AU+QLD:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><style>
+            p{color: black;}
+            .plans {background-color: #e3f3fa;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Features Column */
+.features {
+  text-align: left;
+  min-width: 250px;
+}
+
+.features p {
+  margin: 16px 0;
+  font-size: 15px;
+}
+
+.note {
+  font-size: 13px;
+  color: #777;
+}
+
+.info {
+  font-size: 13px;
+  color: #007BFF;
+  cursor: pointer;
+}
+
+/* Plan Cards */
+.plan-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px;
+  width: 220px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.plan-card h3 {
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+.plan-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  line-height: 2;
+  font-size: 15px;
+}
+
+.price {
+  font-weight: bold;
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+.price span {
+  font-weight: normal;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Buttons */
+.btn-outline {
+  background: transparent;
+  border: 2px solid #3498db;
+  color: #3498db;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-outline:hover {
+  background: #3498db;
+  color: white;
+}
+
+.btn-gold {
+  background: #f7931a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-gold:hover {
+  background: #e68400;
+}
+
+/* Highlight Gold Plan */
+.gold {
+  border-top: 5px solid #f7931a;
+}
+
+@media (max-width: 768px) {
+  .plans {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.faq-section {background-color: #e3f3fa;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.faq-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  color: #003366;
+}
+
+.faq-container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.faq-item {
+  background: white;
+  border: 2px solid #cce7f3;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+/* Question button */
+.faq-question {
+  width: 100%;
+  text-align: left;
+  background: white;
+  color: #003366;
+  border: none;
+  outline: none;
+  padding: 16px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.faq-question:hover {
+  background-color: #f2f9ff;
+}
+
+/* Answer box */
+.faq-answer {
+  background: #f9f9f9;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.faq-answer p {
+  padding: 0 20px 16px 20px;
+  margin: 0;
+  color: #333;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Active state */
+.faq-question.active {
+  background-color: #f2f9ff;
+  border-left: 4px solid #f7931a;
+}
+
+.gold-plan-perks-section {
+    background-color: #002244; /* Dark Navy Blue */
+    padding: 60px 20px 80px; /* Top, sides, bottom padding */
+    text-align: center;
+}
+
+.content-wrapper {
+    max-width: 1100px; /* Limit content width */
+    margin: 0 auto;
+}
+
+/* --- HEADINGS --- */
+.section-title {
+    font-size: 2.5em;
+    font-weight: 700;
+    margin-bottom: 50px;
+    letter-spacing: 1px;
+}
+
+.perk-title {
+    font-size: 1.4em;
+    font-weight: 600;
+    margin: 15px 0 10px;
+}
+
+/* --- PERKS CONTAINER (FLEXBOX LAYOUT) --- */
+.perks-container {
+    display: flex;
+    justify-content: space-around; /* Space out the three cards */
+    gap: 30px; /* Space between cards */
+    margin-bottom: 50px;
+}
+
+.perk-card {
+    flex-basis: 30%; /* Gives each card roughly one-third of the container width */
+    text-align: center;
+}
+
+/* --- PERK ICON PLACEHOLDER (To simulate the circular icons) --- */
+/* NOTE: The original design uses complex images/SVGs for the icons. 
+   You would replace the placeholder with the actual image/SVG code. 
+   For this recreation, I'm assuming you'll use images. */
+.icon-placeholder {
+    /* To simulate the circular/rounded style around the icon */
+    width: 200px; /* Adjust size as needed */
+    height: 200px;
+    border-radius: 50%; /* Makes it a circle */
+    background-color: transparent; /* Assuming the icon itself contains the color/design */
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    overflow: hidden; /* Important for containing images */
+}
+
+.perk-icon {
+    /* If you use the actual icons as PNG/SVG, adjust size here */
+    width: 100%; 
+    height: auto;
+    /* NOTE: You'd need to source the specific images for a perfect match. */
+}
+
+/* --- PERK DESCRIPTION --- */
+.perk-description {
+    font-size: 1em;
+    line-height: 1.5;
+    color: #b0c4de; /* A slightly lighter blue/grey for body text */
+}
+
+
+/* --- CTA BUTTON --- */
+.cta-button {
+    display: inline-block;
+    background-color: #ff8c00; /* Bright Orange color */
+    color: #000; /* Black text on button */
+    padding: 15px 40px;
+    border-radius: 8px; /* Rounded corners */
+    text-decoration: none; /* Remove underline */
+    font-weight: 700;
+    font-size: 1.1em;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #ff9933; /* Slightly lighter orange on hover */
+}
+
+/* --- FOOTER SECTION (Light Blue Background) --- */
+.footer-section {
+    background-color: #add8e6; /* Light Blue color */
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.faq-title {
+    font-size: 2em;
+    font-weight: 700;
+    color: #002244; /* Dark blue text color */
+    margin: 0;
+}
+
+/* --- RESPONSIVE DESIGN FOR SMALLER SCREENS --- */
+@media (max-width: 768px) {
+    .perks-container {
+        flex-direction: column; /* Stack cards vertically on small screens */
+    }
+
+    .perk-card {
+        margin-bottom: 30px;
+    }
+}
+header{background-color: #03194F;}
+footer{background-color: #03194F;}
+        </style>
+    </head>
+ <body>
+    <header class="main-header">
+            <div class="logo-container">
+                <img src="KIDS reading book/logo.webp" alt="logo" class="logo-image" width="10%">
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li>
+                        <a href="new.html">HOME</a>
+                        <a href="school.html">SCHOOLS</a>
+                        <a href="library.html">LIBRARY</a>
+                        <a href="pricing.html">PRICING</a>
+                        <a href="about.html">ABOUT</a>
+                        <a href="login.html" class="nav-active">LOGIN</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+    <div class="library">
+    <h1>Enjoy (way) more with KidsReading Gold</h1>
+    <p>Take advantage of Our Gold Family Plan option to experience all the benefits KidsReading has to offer.</p>
+    <div class="plans">
+      <!-- Features List -->
+      <div class="features">
+        <p>BookChat with the ones you love</p>
+        <p>Full Library access <span class="note">(over 1,000 books and counting!)</span></p>
+        <p>Create customized bookshelves <span class="info">ℹ️</span></p>
+        <p>Bookmarks <span class="info">ℹ️</span></p>
+        <p>Share Gold with 4 others <span class="note">(They’ll have full Gold plan benefits)</span></p>
+      </div>
+
+      <!-- Free Plan -->
+      <div class="plan-card">
+        <h3>Free Plan</h3>
+        <ul>
+          <li>✅</li>
+          <li>Limited <span class="note">(5 books rotate monthly)</span></li>
+          <li>❌</li>
+          <li>❌</li>
+          <li>❌</li>
+        </ul>
+        <div class="price">FREE<br><span>Forever</span></div>
+        <button class="btn-outline">STAY FREE</button>
+      </div>
+
+      <!-- Gold Family Plan -->
+      <div class="plan-card gold">
+        <h3>Gold Family Plan</h3>
+        <ul>
+          <li>✅</li>
+          <li>✅</li>
+          <li>✅</li>
+          <li>✅</li>
+          <li>✅</li>
+        </ul>
+        <div class="price">
+          $14.99<span>/monthly</span><br>
+          <strong>$99.99/annually</strong>
+        </div>
+        <button class="btn-gold">FAMILY GOLD</button>
+      </div>
+    </div><br>
+
+    <section class="gold-plan-perks-section">
+        <div class="content-wrapper">
+            <h2 class="section-title">Gold Plan Perks</h2>
+            
+            <div class="perks-container">
+                
+                <div class="perk-card">
+                    <div class="icon-placeholder">
+                        <img src="KIDS reading book/Copy of pricing-11.50748280.png" alt="Bookshelf Icon" class="perk-icon">
+                    </div>
+                    <h3 class="perk-title">Create customized bookshelves</h3>
+                    <p class="perk-description">
+                        keep your books organized and on display, using as many shelves as you like. Anyone on your Gold Family Plan can access them, too!
+                    </p>
+                </div>
+
+                <div class="perk-card">
+                    <div class="icon-placeholder">
+                        <img src="KIDS reading book/Copy of pricing-22.0265d8e4.png" alt="Bookmark Icon" class="perk-icon">
+                    </div>
+                    <h3 class="perk-title">Save your spot</h3>
+                    <p class="perk-description">
+                        When bedtime cuts your BookChat short, bookmark that spot and jump back in later.
+                    </p>
+                </div>
+
+                <div class="perk-card">
+                    <div class="icon-placeholder">
+                        <img src="KIDS reading book/Copy of pricing-33.8c707c7e.png" alt="Family Icon" class="perk-icon">
+                    </div>
+                    <h3 class="perk-title">Share Gold with Family</h3>
+                    <p class="perk-description">
+                        Add up to 4 people on your Gold Family Plan. They'll have the same full access to Readeo as you.
+                    </p>
+                </div>
+
+            </div>
+
+            <a href="#" class="cta-button">GET STARTED FOR FREE</a>
+        </div>
+    </section><br>
+    <section class="faq-section">
+    <h2>Frequently asked questions</h2>
+
+    <div class="faq-container">
+      <div class="faq-item">
+        <button class="faq-question">➕ What are the benefits of upgrading to a Gold Membership?</button>
+        <div class="faq-answer">
+          <p>Upgrading gives you full access to the library, unlimited BookChat sessions, custom bookshelves, and more.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">➕ What is the difference between a Gold Plan and a Gold Family Plan?</button>
+        <div class="faq-answer">
+          <p>The Gold Family Plan lets you share full Gold benefits with up to four additional members.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">➕ How do I add/remove members to my Gold Family Plan?</button>
+        <div class="faq-answer">
+          <p>You can manage your members easily from your account settings under “Family Sharing.”</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">➕ Can a Free Member BookChat with a Gold Member?</button>
+        <div class="faq-answer">
+          <p>Yes! Free members can join BookChats with Gold members, though some features may be limited.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">➕ Is there any sort of time limit or book restraint for reading sessions?</button>
+        <div class="faq-answer">
+          <p>No, Gold members enjoy unlimited reading time and full access to all books.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">➕ Is a credit card required at signup if I’m signing up for a Free Membership?</button>
+        <div class="faq-answer">
+          <p>No credit card is required for free memberships.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <footer>
+      <div class="footer-links">
+        <div>
+          <h3>Kids Reading</h3>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Library</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Help</h3>
+          <ul>
+            <li><a href="#">Support & FAQ</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy</a></li>
+          </ul>
+        </div>
+        <div class="social">
+          <h3>Follow Us</h3>
+          <div class="icons">
+            <a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+           <a href="#" aria-label="YouTube"><i class="fa fa-youtube-play"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">
+        © 2025 Readeo. All rights reserved. | Terms of Service | Privacy | Patent/Patent Pending
+      </p>
+    </footer>
+ </body>
+</html>

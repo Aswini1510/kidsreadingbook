@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Kid's Reading Book </title>
+        <link rel="stylesheet" type="text/css" href="read.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Playwrite+AU+QLD:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <style>
+            h1{color:  #03194F;}
+            p{color: black;font-size: 24px;}
+            .about1{margin-left: 100px;margin-right: 50px;height: 50vh;}
+            .about1 aside{float: right;}
+            .about2{background-color: rgb(158, 217, 244);}
+
+            .about2{height: 100vh;}
+            .abt2{float: left;}
+            .books-section {
+    background-color: #ADD8E6; /* Light Blue color */
+    padding: 80px 20px; /* Top/bottom and side padding */
+}
+
+.content-wrapper {
+    max-width: 1200px; /* Limit content width */
+    margin: 0 auto;
+    display: flex; /* Use Flexbox for side-by-side columns */
+    align-items: center; /* Vertically align items in the middle */
+    gap: 50px; /* Space between the image and text columns */
+
+    /* For very small screens, stack content */
+    flex-wrap: wrap; 
+}
+
+/* --- IMAGE COLUMN --- */
+.image-column {
+    flex: 1; /* Allows this column to grow and shrink */
+    min-width: 300px; /* Ensure image column doesn't get too small */
+    text-align: center; /* Center the image within its column */
+    position: relative; /* Needed for absolute positioning of individual books if desired */
+}
+
+.book-pile-image {
+    max-width: 100%; /* Ensure image fits within its container */
+    height: auto;
+    display: block; /* Remove extra space below image */
+    margin: 0 auto; /* Center image if it's smaller than container */
+
+    /* You would need to create a composite image like the one shown, 
+       or use individual book images with absolute positioning for a similar effect. 
+       For simplicity, I'm assuming a single "book-pile.png" that looks like the example. */
+}
+
+/* --- TEXT COLUMN --- */
+.text-column {
+    flex: 1; /* Allows this column to grow and shrink */
+    min-width: 350px; /* Ensure text column doesn't get too small */
+    text-align: left; /* Align text to the left */
+}
+
+.section-title {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: #002244; /* Dark blue text color */
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+.section-description {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #36454F; /* Darker grey for body text */
+}
+
+/* --- RESPONSIVE DESIGN FOR SMALLER SCREENS --- */
+@media (max-width: 768px) {
+    .content-wrapper {
+        flex-direction: column; /* Stack columns vertically on small screens */
+        text-align: center; /* Center text content */
+    }
+
+    .text-column {
+        text-align: center; /* Center text for smaller screens when stacked */
+        margin-top: 30px; /* Add some space between image and text */
+    }
+
+    .section-title {
+        font-size: 2em;
+    }
+
+    .section-description {
+        font-size: 1em;
+    }
+}header{background-color: #03194F;}
+footer{background-color: #03194F;}
+        </style>
+    </head>
+ <body>
+    <header class="main-header">
+            <div class="logo-container">
+                <img src="KIDS reading book/logo.webp" alt="logo" class="logo-image" width="10%">
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li>
+                        <a href="new.html">HOME</a>
+                        <a href="school.html">SCHOOLS</a>
+                        <a href="library.html">LIBRARY</a>
+                        <a href="pricing.html">PRICING</a>
+                        <a href="about.html">ABOUT</a>
+                        <a href="login.html" class="nav-active">LOGIN</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+    <div class="about1">
+        <aside><iframe width="560" height="315" src="https://www.youtube.com/embed/XKhc_StPNsM?si=0LNAr8PjCoJjbKlc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></aside>
+        <h1>This is how our story begins</h1>
+        <p>In 2010, Readeo founder coby Neuenschwander and his family moved 1,500 miles away -- and quickly realized video calls alone weren't enough to keep his son and son's grandparents connected.</p>
+        <p>To bridge the distance, Coby turned to the power of stories. Combining beautifully digitized books with video chat technology, Readeo lanched later that year, and BookChat<sup>TM</sup> was patented in 2012. Since then, Readeo has been committed to fostering the joy of reading between loved ones-- near and far.</p>
+    </div>
+
+
+    <section class="books-section">
+        <div class="content-wrapper">
+            <div class="image-column">
+                <img src="KIDS reading book/about.png" alt="Pile of children's books" class="book-pile-image">
+            </div>
+            <div class="text-column">
+                <h2 class="section-title">Thousands of books for the whole family</h2>
+                <p class="section-description">
+                    BookChat gives families a way to spend quality time together, even when they’re apart. We are passionate about growing our library with high-quality books that educate, entertain, and encourage little ones to let their imaginations run wild.
+                </p>
+            </div>
+        </div>
+    </section>
+    <section class="info-section white-bg">
+        <div class="content-wrapper storytime-layout">
+            
+            <div class="column text-column">
+                <h2 class="section-title dark-blue-text">Turn screen time into storytime</h2>
+                <p class="section-description dark-text">
+                    BookChat lets either side of the video call flip through the pages of a picture book easily. This interactive experience captures kids’ attention longer—which makes it no surprise that 90% of Readeo users prefer BookChat over other video chat services to connect with their loved ones.
+                </p>
+            </div>
+
+            <div class="column image-column">
+                <img src="KIDS reading book/download.jpeg" alt="Two children reading on a tablet" class="content-image" width="100%">
+            </div>
+        </div>
+    </section>
+
+     <footer>
+      <div class="footer-links">
+        <div>
+          <h3>Kids Reading</h3>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Library</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Help</h3>
+          <ul>
+            <li><a href="#">Support & FAQ</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy</a></li>
+          </ul>
+        </div>
+        <div class="social">
+          <h3>Follow Us</h3>
+          <div class="icons">
+            <a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+           <a href="#" aria-label="YouTube"><i class="fa fa-youtube-play"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">
+        © 2025 Readeo. All rights reserved. | Terms of Service | Privacy | Patent/Patent Pending
+      </p>
+    </footer>
+ </body>
+</html>
